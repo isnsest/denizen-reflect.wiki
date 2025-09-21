@@ -65,7 +65,7 @@ These tags are added to **all** object types in Denizen.
 - **Usage**:
 ```yaml
   # Convert a MaterialTag into a JavaObjectTag
-  - define my_java_material <'m@stone'.identify>
+  - define my_java_material <material[stone].identify>
   - narrate "Java object is: <[my_java_material]>"
   # Narrates: Java object is: java@<some-uuid>
 ```
