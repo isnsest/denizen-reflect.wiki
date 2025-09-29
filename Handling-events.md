@@ -1,9 +1,11 @@
+```yaml
 world:
     type: world
     debug: false
     events:
         on internal bukkit event event:com.destroystokyo.paper.event.player.PlayerJumpEvent:
         - invoke <context.reflect_event>.setCancelled(true)
+```
 
 This example shows how to use Denizen-Reflect to work with internal Bukkit events in Denizen scripts. The on internal bukkit event event is a built-in Denizen event that allows you to listen to internal server events directly. With Denizen-Reflect, you can call methods, get any fields, and fully work with the event object, giving you complete control over the event's behavior and access to its data.
 
