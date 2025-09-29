@@ -3,3 +3,4 @@
 
 # Documentation
 - [Usage](https://github.com/meigoc/denizen-reflect/wiki/Usage)
+- [Handling events](https://github.com/meigoc/denizen-reflect/wiki/Handling-events)
